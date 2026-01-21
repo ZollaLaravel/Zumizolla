@@ -1,0 +1,4 @@
+project1/db.sqlite3
+__pycache__/
+*.sqlite3
+env/
